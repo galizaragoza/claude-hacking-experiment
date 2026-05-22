@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "defaultMode": "auto",
+
+    "allow": ["Bash", "Read", "Edit", "Grep", "Glob", "WebFetch", "Agent"],
+    "deny": ["Bash(rm -rf *)"]
+  },
+  "model": "opus",
+  "outputStyle": "Explanatory"
+}

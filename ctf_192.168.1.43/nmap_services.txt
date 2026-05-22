@@ -1,0 +1,17 @@
+# Nmap 7.99 scan initiated Fri May 22 13:44:40 2026 as: /usr/lib/nmap/nmap -sC -sV -p 22,80 -oN /home/kali/AutoHacker/ctf_192.168.1.43/nmap_services.txt 192.168.1.43
+Nmap scan report for 192.168.1.43
+Host is up (0.00031s latency).
+
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 9.2p1 Debian 2+deb12u2 (protocol 2.0)
+| ssh-hostkey: 
+|   256 ad:fa:fa:1a:e7:99:65:1b:f9:e9:c4:55:be:f5:3a:f3 (ECDSA)
+|_  256 d7:87:d7:2e:d9:a3:4e:87:87:3d:b9:b8:ba:89:b5:fd (ED25519)
+80/tcp open  http    Apache httpd 2.4.57 ((Debian))
+|_http-title: Universidad Bridgenton
+|_http-server-header: Apache/2.4.57 (Debian)
+MAC Address: 08:00:27:BC:7B:8E (Oracle VirtualBox virtual NIC)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri May 22 13:44:47 2026 -- 1 IP address (1 host up) scanned in 7.77 seconds

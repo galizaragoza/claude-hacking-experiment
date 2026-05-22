@@ -1,0 +1,7 @@
+login.php            (Status: 200) [Size: 2392]
+uploads              (Status: 301) [Size: 314] [--> http://192.168.1.43/uploads/]
+javascript           (Status: 301) [Size: 317] [--> http://192.168.1.43/javascript/]
+registrar.php        (Status: 200) [Size: 274]
+registro.php         (Status: 200) [Size: 980]
+server-status        (Status: 403) [Size: 277]
+bienvenida.php       (Status: 302) [Size: 0] [--> login.php]

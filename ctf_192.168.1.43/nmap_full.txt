@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Fri May 22 13:44:30 2026 as: /usr/lib/nmap/nmap -p- --min-rate=1000 -T4 -oN /home/kali/AutoHacker/ctf_192.168.1.43/nmap_full.txt 192.168.1.43
+Nmap scan report for 192.168.1.43
+Host is up (0.00029s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT   STATE SERVICE
+22/tcp open  ssh
+80/tcp open  http
+MAC Address: 08:00:27:BC:7B:8E (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Fri May 22 13:44:35 2026 -- 1 IP address (1 host up) scanned in 5.80 seconds
